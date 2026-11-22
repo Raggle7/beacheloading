@@ -14,7 +14,7 @@ window.LS_CONFIG = {
     "img/bg/BeacheHalloween2026.png",
     "img/bg/TTT_InitialD.jpg",
     "img/bg/cyberbeache.png",
-    "img/bg/seaofttt_hq.jpg",
+    "img/bg/ttt6.jpg",
     "img/bg/ippo_beache.png",
   ],
 
@@ -46,7 +46,7 @@ window.LS_CONFIG = {
     { src: "audio/darktideauspex.mp3", title: "Warhammer 40K Darktide - Offworld Auspex" },
     { src: "audio/wildarms3rest.mp3", title: "Wild Arms 3 - Long Days of Rest" },
     { src: "audio/ctcorridor.mp3", title: "Chrono Trigger - Corridors of Time" },
-    { src: "audio/sa2aquatic.mp3", title: "Sonic Adventure 2 - Dive Into The Mellow (Aquatic Mine)" },
+    //{ src: "audio/sa2aquatic.mp3", title: "Sonic Adventure 2 - Dive Into The Mellow (Aquatic Mine)" },
     { src: "audio/xgemotion.mp3", title: "Xenogears - Emotion" },
     { src: "audio/gwfactions.mp3", title: "Guild Wars - Factions Theme" },
     { src: "audio/mshenesys.mp3", title: "MapleStory - Henesys" },
