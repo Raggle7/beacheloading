@@ -54,6 +54,7 @@ window.LS_CONFIG = {
     { src: "audio/ffxbesaid.mp3", title: "Final Fantasy X - Besaid Island" },
     { src: "audio/ebname.mp3", title: "Earthbound - Your Name Please (Noiseless)" },
     { src: "audio/y0substory.mp3", title: "Yakuza 0 - Sub Story Theme" },
+    { src: "audio/leonida.mp3", title: "Overmono - Welcome to Leonida" },
     { src: "audio/mysticruins1.mp3", title: "Mystic Ruins Departing" },
     { src: "audio/mysticruins2.mp3", title: "Train Arriving" },
     { src: "audio/shenmue2mm.mp3", title: "Shenmue 2 Main Menu" }
@@ -100,7 +101,7 @@ window.LS_CONFIG = {
     "'Bullshit.' — Jack Garland",
     "My name is Jensen Huang and I hate every single one of you. All of you are fat, unemployed, integrated-gpu-using degenerates who spend every second complaining about GPU prices on Reddit.",
     "The game gives you favorable matches when you come back after not playing for a while. You think you carried, but enemy team was just full of monkeys.",
-    "GET GROCERIES BY THE 27TH.",
+    "GET GROCERIES BY THE 18TH.",
     "The fun died the moment you literal fetus looking, born after 9/11, confused by landline a phone, never heard nor touched a VHS tape, can't function in public, mumble (c)rap listening, broccoli hair having, don't know how to read analog clocks, easily scammed by microtransactions, unable to use spreadsheet ♥♥♥♥♥ started playing here."
     
   ],
