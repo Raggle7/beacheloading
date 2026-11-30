@@ -13,9 +13,8 @@ window.LS_CONFIG = {
     "img/bg/beacheslam.png",
     "img/bg/BeacheHalloween2026.png",
     "img/bg/TTT_InitialD.jpg",
-    "img/bg/cyberbeache.png",
     "img/bg/ttt6.jpg",
-    "img/bg/ippo_beache.png",
+    "img/bg/ippo_beache.png"
   ],
 
   // Optional images for specific maps; these replace the pool on that map.
