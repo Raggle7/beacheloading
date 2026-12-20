@@ -33,8 +33,8 @@ window.LS_CONFIG = {
   // (otherwise the file name is shown). 128-160 kbps MP3/OGG keeps files small.
   music: [
     { src: "audio/ggaworldly.mp3", title: "Goemon's Great Adventure - Worldly Town Night" },
-    { src: "audio/mmlapple.mp3", title: "Megaman legends - Apple Market" },
-    { src: "audio/ff14distance.mp3", title: "Final Fantasy XIV - Close In The Distance" },
+    //{ src: "audio/mmlapple.mp3", title: "Megaman legends - Apple Market" },
+    //{ src: "audio/ff14distance.mp3", title: "Final Fantasy XIV - Close In The Distance" },
     //{ src: "audio/darkchao.mp3", title: "Sonic Adventure 2 - Dark Chao Theme" },
     //{ src: "audio/nujabes.mp3", title: "Nujabes - Luv(sic.) pt3 (feat. Shing02)" },
     { src: "audio/dothackmenu.mp3", title: ".Hack// - Desktop Theme" },
@@ -42,14 +42,14 @@ window.LS_CONFIG = {
     { src: "audio/mvc3.mp3", title: "Marvel vs Capcom 3 - Online Lobby" },
     //{ src: "audio/restareamelee.mp3", title: "Super Smash Bros Melee - Rest Area" },
     { src: "audio/fft.mp3", title: "Final Fantasy Tactics - Menu" },
-    { src: "audio/darktideauspex.mp3", title: "Warhammer 40K Darktide - Offworld Auspex" },
+    //{ src: "audio/darktideauspex.mp3", title: "Warhammer 40K Darktide - Offworld Auspex" },
     { src: "audio/wildarms3rest.mp3", title: "Wild Arms 3 - Long Days of Rest" },
     { src: "audio/ctcorridor.mp3", title: "Chrono Trigger - Corridors of Time" },
     //{ src: "audio/sa2aquatic.mp3", title: "Sonic Adventure 2 - Dive Into The Mellow (Aquatic Mine)" },
     { src: "audio/xgemotion.mp3", title: "Xenogears - Emotion" },
     { src: "audio/gwfactions.mp3", title: "Guild Wars - Factions Theme" },
-    { src: "audio/mshenesys.mp3", title: "MapleStory - Henesys" },
-    { src: "audio/osrsnewbie.mp3", title: "Runescape - Newbie Melody" },
+    //{ src: "audio/mshenesys.mp3", title: "MapleStory - Henesys" },
+    //{ src: "audio/osrsnewbie.mp3", title: "Runescape - Newbie Melody" },
     { src: "audio/ffxbesaid.mp3", title: "Final Fantasy X - Besaid Island" },
     { src: "audio/ebname.mp3", title: "Earthbound - Your Name Please (Noiseless)" },
     { src: "audio/y0substory.mp3", title: "Yakuza 0 - Sub Story Theme" },
@@ -59,6 +59,7 @@ window.LS_CONFIG = {
     { src: "audio/playonline.mp3", title: "FFXI/PlayOnline - Dolphin" },
     { src: "audio/xb3lifesend.mp3", title: "Xenoblade Chronicles 3: Future Redeemed - At Our Life's End" },
     { src: "audio/sbsmiles.mp3", title: "Earthbound - Smiles & Tears" },
+    { src: "audio/ffxspira.mp3", title: "Final Fantasy X - Spira Unplugged" },
     { src: "audio/shenmue2mm.mp3", title: "Shenmue 2 Main Menu" }
     //{ src: "audio/SA2 - Ghost's Pumpkin Soup.mp3", title: "Sonic Adventure 2 - Ghost's Pumpkin Soup" }
   ],
