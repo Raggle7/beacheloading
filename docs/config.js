@@ -57,6 +57,8 @@ window.LS_CONFIG = {
     { src: "audio/mysticruins1.mp3", title: "Mystic Ruins Departing" },
     { src: "audio/mysticruins2.mp3", title: "Train Arriving" },
     { src: "audio/playonline.mp3", title: "FFXI/PlayOnline - Dolphin" },
+    { src: "audio/xb3lifesend.mp3", title: "Xenoblade Chronicles 3: Future Redeemed - At Our Life's End" },
+    { src: "audio/sbsmiles.mp3", title: "Earthbound - Smiles & Tears" },
     { src: "audio/shenmue2mm.mp3", title: "Shenmue 2 Main Menu" }
     //{ src: "audio/SA2 - Ghost's Pumpkin Soup.mp3", title: "Sonic Adventure 2 - Ghost's Pumpkin Soup" }
   ],
